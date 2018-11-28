@@ -1,6 +1,8 @@
 ## High-Level Architecture Overview
 
-### CORE
+![rfid-clone-inspector](https://user-images.githubusercontent.com/43246330/49175834-5dfbb180-f341-11e8-8ae5-73f056726a87.png)
+
+## CORE
 Core is the building blocks not specific to any domain or technology, containing generic building blocks like lists, case classes and actors. It will never include technological concepts, e.g. REST or databases.
 
 ### DOMAIN (COMMON)
